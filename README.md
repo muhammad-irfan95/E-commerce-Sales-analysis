@@ -97,7 +97,7 @@ Note: Folder and file names can be adjusted according to the actual uploaded pro
 
 👨‍💻 Author
 
-Erfan Khan
+MUHAMMAD IRFAN
 
 🎓 B.Tech – Computer Science & Information Technology
 
